@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "xumovisuals",
+  "version": "${version}",
+  "name": "XumoVisuals",
+  "description": "Client-side visual customization and cosmetics preview for Minecraft.",
+  "authors": ["XumoVisuals Team"],
+  "contact": {"sources": "https://github.com/andrewvalko2014-create/XumoVisuals"},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {"client": ["dev.xumo.visuals.XumoVisualsClient"]},
+  "depends": {"fabricloader": ">=0.18.0", "minecraft": "~1.21.11", "java": ">=21", "fabric-api": "*"}
+}
