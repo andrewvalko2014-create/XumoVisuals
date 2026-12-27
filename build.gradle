@@ -1,6 +1,5 @@
 
 plugins {
-    // ИЗМЕНЕНО: правильный Loom для Minecraft 1.21.11
     id 'net.fabricmc.fabric-loom-remap' version '1.14.10'
     id 'maven-publish'
 }
@@ -13,9 +12,13 @@ base {
 }
 
 dependencies {
-    minecraft "com.mojang:minecraft:1.21.11"
-    mappings "net.fabricmc:yarn:1.21.11+build.4:v2"
+    minecraft "com.mojang:minecraft:${project.minecraft_version}"
+    mappings "net.fabricmc:yarn:${project.yarn_mappings}:v2"
+
     modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+
+    // ДОБАВЛЕНО: Fabric API — необходима для событий и клавиш
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_api_version}"
 }
 
 processResources {
