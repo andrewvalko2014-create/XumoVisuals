@@ -3,7 +3,6 @@ package dev.xumo.visuals;
 import net.minecraft.client.gui.DrawContext;
 import net.minecraft.client.gui.screen.Screen;
 import net.minecraft.text.Text;
-import net.minecraft.util.Util;
 import java.util.ArrayList;
 import java.util.List;
 
